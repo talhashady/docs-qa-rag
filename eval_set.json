@@ -1,0 +1,16 @@
+[
+  {"q": "How many days of annual leave do employees get?", "source": "employee_handbook.md", "answer_has": "20"},
+  {"q": "What is the notice period after probation is confirmed?", "source": "employee_handbook.md", "answer_has": "one month"},
+  {"q": "How much is the internet allowance for remote workers?", "source": "employee_handbook.md", "answer_has": "5,000"},
+  {"q": "Can I carry over unused vacation days?", "source": "employee_handbook.md", "answer_has": "5 days"},
+  {"q": "When are the core working hours?", "source": "employee_handbook.md", "answer_has": "11:00"},
+  {"q": "What is the minimum password length?", "source": "it_security_policy.md", "answer_has": "14"},
+  {"q": "Who do I tell if my laptop gets stolen, and how fast?", "source": "it_security_policy.md", "answer_has": "one hour"},
+  {"q": "Am I allowed to paste client data into ChatGPT?", "source": "it_security_policy.md", "answer_has": "never"},
+  {"q": "How quickly must the on-call engineer acknowledge an alert?", "source": "it_security_policy.md", "answer_has": "15 minutes"},
+  {"q": "What is the hotel budget per night in Lahore?", "source": "expense_policy.md", "answer_has": "25,000"},
+  {"q": "How long do I have to submit an expense claim?", "source": "expense_policy.md", "answer_has": "30 days"},
+  {"q": "Can I expense a new chair for working from home?", "source": "expense_policy.md", "answer_has": "60,000"},
+  {"q": "Who approves a claim of PKR 80,000?", "source": "expense_policy.md", "answer_has": "Finance"},
+  {"q": "What is the daily food allowance on business trips?", "source": "expense_policy.md", "answer_has": "4,000"}
+]
